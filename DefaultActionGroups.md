@@ -1,5 +1,3 @@
-
-
 ## [Basic](https://directory.getdrafts.com/g/2CZ)
 
 ### Copy
